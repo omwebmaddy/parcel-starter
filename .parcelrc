@@ -1,0 +1,12 @@
+{
+  "extends": "@parcel/config-default",
+  "transformers": {
+    "*.html": ["@parcel/transformer-posthtml", "@parcel/transformer-html"],
+    "*.{jpg,jpeg,png,gif,webp,svg,ico}": ["@parcel/transformer-raw"]
+  },
+  "optimizers": {
+    "*.{jpg,jpeg,png,gif,webp,svg,ico}": []
+  },
+  "namers": ["./parcel-namer-plugin.js", "@parcel/namer-default"]
+}
+
